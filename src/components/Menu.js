@@ -65,17 +65,19 @@ function Menu({ menu, setMenu }) {
                     l: 'Faculty',
                     link: `/dept/${dept}/Faculty`
                 }, 
-                {
-                    l: 'Superannuated Faculty',
-                    link: `/dept/${dept}/SuperannuatedFaculty`
-                }, {
+                 {
                     l: 'Adjunct Faculty',
                     link: `/dept/${dept}/AdjunctFaculty`
                 }, 
+
                 {
                     l: 'Professor Emeritus',
                     link: `/dept/${dept}/ProfessorEmeritus`
                 }, 
+                                {
+                    l: 'Superannuated Faculty',
+                    link: `/dept/${dept}/SuperannuatedFaculty`
+                },
                 {
                     l: 'PhD Scholars',
                     link: `/dept/${dept}/PhdScholar`
