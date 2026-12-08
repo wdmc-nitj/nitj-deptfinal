@@ -18,6 +18,7 @@ import Students from './pages/Students';
 import PhdScholar from './pages/PhdScholar';
 import AdjunctFaculty from './pages/AdjunctFaculty';
 import SuperannuatedFaculty from './pages/SuperannuatedFaculty';
+import ProfessorEmeritus from './pages/ProfessorEmeritus';
 import Profile from './components/Profile';
 import FacultyLogin from './pages/FacultyLogin';
 import ResearchArea from './pages/ResearchArea';
@@ -98,9 +99,11 @@ const AppRouter = () => {
                       <Route path=':dept/PhdScholar' element={<PhdScholar />} />
                       <Route path=':dept/AdjunctFaculty' element={<AdjunctFaculty />} />
                       <Route path=':dept/SuperannuatedFaculty' element={<SuperannuatedFaculty />} />
+                      <Route path=':dept/ProfessorEmeritus' element={<ProfessorEmeritus />} />
                       <Route path=':dept/PhdScholar/:id' element={<Profile peopleType="PhdScholar" />} />
                       <Route path=':dept/AdjunctFaculty/:id' element={<Profile peopleType="AdjunctFaculty" />} />
                       <Route path=':dept/SuperannuatedFaculty/:id' element={<Profile peopleType="SuperannuatedFaculty" />} />
+                      <Route path=':dept/ProfessorEmeritus/:id' element={<Profile peopleType="ProfessorEmeritus" />} />
                       <Route path=':dept/login/:status' element={<FacultyLogin />} />
                       <Route path=':dept/login/*' element={<FacultyLogin />} />
                       <Route path=':dept/onClickForgotPass/*' element={<AfterForgotPass />} />
@@ -134,9 +137,11 @@ const AppRouter = () => {
                       <Route path=':dept/PhdScholar' element={<PhdScholar />} />
                       <Route path=':dept/AdjunctFaculty' element={<AdjunctFaculty />} />
                       <Route path=':dept/SuperannuatedFaculty' element={<SuperannuatedFaculty />} />
+                      <Route path=':dept/ProfessorEmeritus' element={<ProfessorEmeritus />} />
                       <Route path=':dept/PhdScholar/:id' element={<Profile peopleType="PhdScholar" />} />
                       <Route path=':dept/AdjunctFaculty/:id' element={<Profile peopleType="AdjunctFaculty" />} />
                       <Route path=':dept/SuperannuatedFaculty/:id' element={<Profile peopleType="SuperannuatedFaculty" />} />
+                      <Route path=':dept/ProfessorEmeritus/:id' element={<Profile peopleType="ProfessorEmeritus" />} />
                       <Route path=':dept/login/:status' element={<FacultyLogin />} />
                       <Route path=':dept/login/*' element={<FacultyLogin />} />
                       {/* <Route path=':dept/onClickForgotPass/*' element={<AfterForgotPass />} /> */}
